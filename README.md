@@ -1,6 +1,6 @@
 # Garra Robótica Seletora de Cores para Robótica Educacional (PENSARINHO) em MicroPython
 
-Projeto feito em equipe IEEE RAS UFC, fui responsável pela lógica computacional de uma garra robótica educacional capaz de realizar uma varredura do ambiente, detectar objetos por distância, coletá-los e separá-los por cor. O sistema foi desenvolvido em **MicroPython** e utiliza servomotores, sensor ultrassônico e sensor de cor TCS230/TCS3200.
+Projeto feito em equipe IEEE RAS UFC, fui responsável pela lógica computacional. É uma garra robótica educacional capaz de realizar uma varredura do ambiente, detectar objetos por distância, coletá-los e separá-los por cor. O sistema foi desenvolvido em **MicroPython** e utiliza servomotores, sensor ultrassônico e sensor de cor TCS230/TCS3200.
 
 ## Funcionamento
 
